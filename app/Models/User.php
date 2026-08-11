@@ -1,0 +1,23 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Foundation\Auth\User as Authenticatable;
+
+class User extends Authenticatable
+{
+    use HasFactory;
+
+    protected $fillable = [
+        'name',     // ใช้แทน username
+        'email',
+        'password',
+        'tel',      // ถ้าเพิ่มคอลัมน์ tel
+    ];
+
+    protected $hidden = [
+        'password',
+        'remember_token',
+    ];
+}
