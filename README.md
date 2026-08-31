@@ -1,4 +1,4 @@
-# 🍽️ POS Restaurant - Installation & Setup Guide
+#  POS Restaurant - Installation & Setup Guide
 
 A comprehensive Point of Sale (POS) system for restaurant management, built with **Laravel**, **MySQL**, and modern frontend tools.
 
