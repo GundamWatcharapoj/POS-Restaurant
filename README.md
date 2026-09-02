@@ -135,5 +135,5 @@ The **POS Restaurant** application is now fully installed and ready to use! 🎉
 ## 👨‍💻 Developer Information
 
 **Watcharapoj Vichachang**  
-* **GitHub Profile:** [github.com/Gundamlnwza191](https://github.com/Gundamlnwza191)
-* **Project Repository:** [POS-Restaurant](https://github.com/Gundamlnwza191/POS-Restaurant)
+* **GitHub Profile:** [github.com/GundamWatcharapoj](https://github.com/GundamWatcharapoj)
+* **Project Repository:** [POS-Restaurant](https://github.com/GundamWatcharapoj/POS-Restaurant)
