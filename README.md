@@ -131,9 +131,3 @@ The **POS Restaurant** application is now fully installed and ready to use! 🎉
   Run `php artisan key:generate` and restart `php artisan serve`.
 
 ---
-
-## 👨‍💻 Developer Information
-
-**Watcharapoj Vichachang**  
-* **GitHub Profile:** [github.com/GundamWatcharapoj](https://github.com/GundamWatcharapoj)
-* **Project Repository:** [POS-Restaurant](https://github.com/GundamWatcharapoj/POS-Restaurant)
