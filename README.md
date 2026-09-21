@@ -4,7 +4,7 @@ A comprehensive Point of Sale (POS) system for restaurant management, built with
 
 ---
 
-## 📋 System Requirements
+##  System Requirements
 
 Before you begin, ensure you have the following installed on your machine:
 * **PHP** (>= 8.1)
@@ -14,7 +14,7 @@ Before you begin, ensure you have the following installed on your machine:
 
 ---
 
-## 🚀 Step-by-Step Installation
+##  Step-by-Step Installation
 
 ### 1. Download the Project from GitHub
 * Go to the repository: [POS-Restaurant on GitHub](https://github.com/Gundamlnwza191/POS-Restaurant)
@@ -73,7 +73,7 @@ DB_USERNAME=root
 DB_PASSWORD=
 ```
 
-> ⚠️ **Note:** Create an empty database named `pos_restaurant` (or your chosen `DB_DATABASE` name) in phpMyAdmin or your database manager before proceeding.
+>  **Note:** Create an empty database named `pos_restaurant` (or your chosen `DB_DATABASE` name) in phpMyAdmin or your database manager before proceeding.
 
 ---
 
@@ -115,7 +115,7 @@ http://127.0.0.1:8000
 ### 9. Access the Application
 Open your web browser and navigate to:
 
-👉 **[http://127.0.0.1:8000](http://127.0.0.1:8000)**
+ **[http://127.0.0.1:8000](http://127.0.0.1:8000)**
 
 The **POS Restaurant** application is now fully installed and ready to use! 🎉
 
