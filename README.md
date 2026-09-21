@@ -121,7 +121,7 @@ The **POS Restaurant** application is now fully installed and ready to use! 🎉
 
 ---
 
-## 🛠️ Common Troubleshooting
+##  Common Troubleshooting
 
 * **Permission Denied (Storage / Cache):**
   Run `php artisan storage:link` and ensure `storage` and `bootstrap/cache` directories are writable.
