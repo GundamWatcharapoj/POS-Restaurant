@@ -1,4 +1,4 @@
-#  POS Restaurant - Installation & Setup Guide //GreenTea POS
+#  POS Restaurant - Installation & Setup Guide //GreenTea POS 🥬🥬
 
 A comprehensive Point of Sale (POS) system for restaurant management, built with **Laravel**, **MySQL**, and modern frontend tools.
 
